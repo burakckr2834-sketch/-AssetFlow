@@ -1,0 +1,6 @@
+# AssetFlow 5.0
+Local IT asset management portfolio prototype. Python 3.12, SQLite, vanilla JS.
+
+Run `python -m pip install -r requirements.txt` then `python enterprise.py`. Open http://127.0.0.1:5000. Windows: Baslat.bat.
+Demo accounts: admin/demo1234, viewer/viewer1234, technician/tech1234, finance/finance1234. Role permissions are enforced for writes; all roles can read records. Enterprise tools contains Kanban, QR, printable assignment receipts, XLSX import, attachments, budget allocation and SLA metrics. English translation covers navigation and selected new labels only. Budget usage estimates assigned asset unit costs, not accounting expenditure. SLA measures closure by due date; old closed tickets without timestamps are excluded.
+SMTP: configure SMTP_HOST, SMTP_PORT, SMTP_FROM, SMTP_TO, SMTP_USER, SMTP_PASSWORD in environment. Background worker checks overdue tickets every minute. No SMTP delivery tested. API overview: /api/docs. Docker: docker build -t assetflow . then docker run --rm -p 127.0.0.1:5000:5000 assetflow. Container data is ephemeral unless persisted. For migration, stop old app and copy assetflow.db into this folder after backing it up. Production deployment requires security review, HTTPS, stronger authentication and backups. Never commit database or credentials.

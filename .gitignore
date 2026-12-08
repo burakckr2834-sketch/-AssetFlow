@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Database
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Environment and security
+.env
+.env.*
+!.env.example
+
+# Virtual environment
+venv/
+.venv/
+
+# User files
+uploads/
+backups/
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
